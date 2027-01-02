@@ -15,7 +15,7 @@ Interactive Power BI reports built on sales, HR, finance, supply chain, and cont
 
 ## Files
 
-- 'Sales_Dashboard-HR-Finance-Supply Change DB.pbix`: Power BI report file. Open it in Power BI Desktop (Windows, free to download).
+- 'Sales_Dashboard DB.pbix''HR-Finance-Supply Change DB.pbix`: Power BI report file. Open it in Power BI Desktop (Windows, free to download).
 
 ## Data
 
